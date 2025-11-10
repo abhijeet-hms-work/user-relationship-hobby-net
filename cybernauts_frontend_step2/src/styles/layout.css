@@ -1,0 +1,5 @@
+
+.layout{display:flex;flex-direction:column;height:100vh;}
+.toolbar{background:#6e44ff;padding:10px;color:#fff;}
+.content{display:flex;flex:1;}
+.sidebar{width:200px;background:#f3eaff;padding:10px;}
